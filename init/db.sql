@@ -334,6 +334,8 @@ create table osu.match_users
     ending_stats     jsonb,
     reconstructed_pp integer  default 0           not null,
     placement        smallint default 0           not null,
+    title            text     default null,
+    title_metric     numeric  default null,
     primary key (match_id, user_id)
 );
 
