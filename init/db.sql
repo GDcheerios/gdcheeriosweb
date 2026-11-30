@@ -294,6 +294,7 @@ create table osu.scores
     rank         text                     default 'f'::text                                                                                                                                           not null,
     pp           double precision         default 0,
     score        bigint                   default 0                                                                                                                                                   not null,
+    hits         integer                  default 0                                                                                                                                                   not null,
     user_id      bigint                                                                                                                                                                               not null
         constraint scores_users_id_fk
             references osu.users
