@@ -337,6 +337,20 @@ create table osu.match_users
     primary key (match_id, user_id)
 );
 
+create table osu.titles
+(
+    match_id     integer           not null
+        constraint titles_matches_id_fk
+            references osu.matches
+            on update cascade on delete cascade,
+    user_id      integer           not null
+        constraint titles_users_id_fk
+            references osu.users
+            on update cascade on delete cascade,
+    title        text              not null,
+    title_metric numeric default 0 not null
+);
+
 create table osu.match_metrics
 (
     match_id  integer               not null
