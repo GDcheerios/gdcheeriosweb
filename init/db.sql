@@ -348,7 +348,8 @@ create table osu.titles
             references osu.users
             on update cascade on delete cascade,
     title        text              not null,
-    title_metric numeric default 0 not null
+    title_metric numeric default 0 not null,
+    suffix       text    default null
 );
 
 create table osu.match_metrics
