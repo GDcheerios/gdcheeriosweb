@@ -246,25 +246,26 @@ CREATE TABLE gq.metrics
 -- ==========================================
 create table osu.users
 (
-    id           bigint                                                                                                                                        not null
+    id            bigint                                                                                                                                        not null
         primary key,
-    username     text,
-    total_score  bigint                   default 0                                                                                                            not null,
-    playcount    integer                  default 0                                                                                                            not null,
-    accuracy     numeric(5, 2)            default 0                                                                                                            not null,
-    pp           integer                  default 0                                                                                                            not null,
-    global_rank  integer                  default 0                                                                                                            not null,
-    last_refresh timestamp with time zone default now()                                                                                                        not null,
-    avatar       text                     default 'https://a.ppy.sh/1'::text                                                                                   not null,
-    background   text                     default 'https://c4.wallpaperflare.com/wallpaper/39/35/772/osu-games-art-digital-art-hd-wallpaper-preview.jpg'::text not null,
-    country_rank integer                  default 0                                                                                                            not null,
-    grade_ss     integer                  default 0                                                                                                            not null,
-    grade_ssh    integer                  default 0                                                                                                            not null,
-    grade_s      integer                  default 0                                                                                                            not null,
-    grade_sh     integer                  default 0                                                                                                            not null,
-    grade_a      integer                  default 0                                                                                                            not null,
-    ranked_score bigint                   default 0                                                                                                            not null,
-    total_hits   integer                  default 0                                                                                                            not null
+    username      text,
+    total_score   bigint                   default 0                                                                                                            not null,
+    playcount     integer                  default 0                                                                                                            not null,
+    accuracy      numeric(5, 2)            default 0                                                                                                            not null,
+    pp            integer                  default 0                                                                                                            not null,
+    global_rank   integer                  default 0                                                                                                            not null,
+    last_refresh  timestamp with time zone default now()                                                                                                        not null,
+    avatar        text                     default 'https://a.ppy.sh/1'::text                                                                                   not null,
+    background    text                     default 'https://c4.wallpaperflare.com/wallpaper/39/35/772/osu-games-art-digital-art-hd-wallpaper-preview.jpg'::text not null,
+    country_rank  integer                  default 0                                                                                                            not null,
+    grade_ss      integer                  default 0                                                                                                            not null,
+    grade_ssh     integer                  default 0                                                                                                            not null,
+    grade_s       integer                  default 0                                                                                                            not null,
+    grade_sh      integer                  default 0                                                                                                            not null,
+    grade_a       integer                  default 0                                                                                                            not null,
+    ranked_score  bigint                   default 0                                                                                                            not null,
+    total_hits    integer                  default 0                                                                                                            not null,
+    participation integer                  default 0                                                                                                            not null
 );
 
 create table osu.matches
